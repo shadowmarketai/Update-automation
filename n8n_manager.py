@@ -38,8 +38,8 @@ CONFIG = {
     "host": "213.210.21.253",
     "port": 22,
     "username": "root",
-    "password": "Mkumaran@2931",
-    "n8n_url": "https://n8n.srv935969.hstgr.cloud",
+    "password": "YOUR-PASSWORD",
+    "n8n_url": "YOUR-N8N-URL",
     "backup_dir": "D:\\SHADOW MARKET\\automation-scripts\\n8n_backups"
 }
 
